@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прайс-лист — Альфа-Дент</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div>
+                    <i class="fas fa-map-marker-alt"></i> г. Барнаул, пр-т Калинина, 28 (вход с торца)
+                </div>
+                <div>
+                    <i class="fas fa-phone"></i> <a href="tel:+73852995791">+7 (3852) 99-57-91</a> | 
+                    <a href="tel:+73852995792">+7 (3852) 99-57-92</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <a href="index.html" class="logo" style="text-decoration: none;">
+                    <div class="logo-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Альфа-Дент</h1>
+                        <span>Стоматологическая клиника</span>
+                    </div>
+                </a>
+                <nav class="nav" id="nav">
+                    <a href="index.html" ><i class="fas fa-home"></i> Главная</a>
+                    <a href="uslugi.html" ><i class="fas fa-stethoscope"></i> Услуги</a>
+                    <a href="ceny.html" class="active"><i class="fas fa-ruble-sign"></i> Цены</a>
+                    <a href="vrachi.html" ><i class="fas fa-user-md"></i> Врачи</a>
+                    <a href="otzyvy.html" ><i class="fas fa-comments"></i> Отзывы</a>
+                    <a href="akcii.html" ><i class="fas fa-percent"></i> Акции</a>
+                    <a href="poleznaya.html" ><i class="fas fa-book-medical"></i> Статьи</a>
+                    <a href="licenzii.html" ><i class="fas fa-certificate"></i> Лицензии</a>
+                    <a href="kontakty.html" ><i class="fas fa-address-book"></i> Контакты</a>
+                </nav>
+                <div class="burger" id="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ЗАГОЛОВОК СТРАНИЦЫ -->
+    <section class="hero" style="padding: 60px 0;">
+        <div class="container">
+            <h2 style="font-size: 36px;" data-aos="fade-down">Прайс-лист</h2>
+            <p style="margin-top: 15px;" data-aos="fade-up" data-aos-delay="100">Актуальные цены на все виды стоматологических услуг</p>
+        </div>
+    </section>
+
+    <!-- КОНТЕНТ -->
+    <section class="section">
+    <div class="container">
+
+        <!-- Консультации и диагностика -->
+        <div class="section-title" data-aos="fade-up">
+            <h2>Консультации и диагностика</h2>
+        </div>
+        <table class="price-table mb-30" data-aos="fade-up">
+            <thead>
+                <tr>
+                    <th>Услуга</th>
+                    <th>Цена</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><i class="fas fa-user-md" style="color: var(--primary); margin-right: 10px;"></i> Первичная консультация стоматолога</td><td class="price">500 ₽</td></tr>
+                <tr><td><i class="fas fa-redo" style="color: var(--primary); margin-right: 10px;"></i> Повторная консультация</td><td class="price">0 ₽</td></tr>
+                <tr><td><i class="fas fa-x-ray" style="color: var(--primary); margin-right: 10px;"></i> Прицельный рентгеновский снимок</td><td class="price">800 ₽</td></tr>
+                <tr><td><i class="fas fa-cube" style="color: var(--primary); margin-right: 10px;"></i> Компьютерная томография (КТ) 3D-снимок</td><td class="price">2 500 ₽</td></tr>
+            </tbody>
+        </table>
+
+        <!-- Лечение -->
+        <div class="section-title" style="margin-top: 50px;" data-aos="fade-up">
+            <h2>Лечение зубов</h2>
+        </div>
+        <table class="price-table mb-30" data-aos="fade-up">
+            <thead>
+                <tr>
+                    <th>Услуга</th>
+                    <th>Цена</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><i class="fas fa-tooth" style="color: var(--primary); margin-right: 10px;"></i> Лечение кариеса (простое)</td><td class="price">от 1 500 ₽</td></tr>
+                <tr><td><i class="fas fa-tooth" style="color: var(--primary); margin-right: 10px;"></i> Лечение кариеса (среднее)</td><td class="price">от 2 500 ₽</td></tr>
+                <tr><td><i class="fas fa-tooth" style="color: var(--primary); margin-right: 10px;"></i> Лечение кариеса (сложное)</td><td class="price">от 3 500 ₽</td></tr>
+                <tr><td><i class="fas fa-project-diagram" style="color: var(--primary); margin-right: 10px;"></i> Лечение пульпита (1 канал)</td><td class="price">от 2 000 ₽</td></tr>
+                <tr><td><i class="fas fa-project-diagram" style="color: var(--primary); margin-right: 10px;"></i> Лечение пульпита (2 канала)</td><td class="price">от 3 500 ₽</td></tr>
+                <tr><td><i class="fas fa-project-diagram" style="color: var(--primary); margin-right: 10px;"></i> Лечение пульпита (3 канала)</td><td class="price">от 5 000 ₽</td></tr>
+                <tr><td><i class="fas fa-fill-drip" style="color: var(--primary); margin-right: 10px;"></i> Пломбирование каналов</td><td class="price">от 1 500 ₽</td></tr>
+            </tbody>
+        </table>
+
+        <!-- Гигиена и отбеливание -->
+        <div class="section-title" style="margin-top: 50px;" data-aos="fade-up">
+            <h2>Профилактика и эстетика</h2>
+        </div>
+        <table class="price-table mb-30" data-aos="fade-up">
+            <thead>
+                <tr>
+                    <th>Услуга</th>
+                    <th>Цена</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><i class="fas fa-sparkles" style="color: var(--primary); margin-right: 10px;"></i> Профессиональная гигиена полости рта (комплексная)</td><td class="price">3 000 ₽</td></tr>
+                <tr><td><i class="fas fa-wave-square" style="color: var(--primary); margin-right: 10px;"></i> Ультразвуковая чистка</td><td class="price">2 000 ₽</td></tr>
+                <tr><td><i class="fas fa-wind" style="color: var(--primary); margin-right: 10px;"></i> Чистка AirFlow</td><td class="price">2 500 ₽</td></tr>
+                <tr><td><i class="fas fa-magic" style="color: var(--primary); margin-right: 10px;"></i> Полировка зубов</td><td class="price">1 000 ₽</td></tr>
+                <tr><td><i class="fas fa-sun" style="color: var(--primary); margin-right: 10px;"></i> Отбеливание Zoom 4 (оба ряда)</td><td class="price">15 000 ₽</td></tr>
+                <tr><td><i class="fas fa-sun" style="color: var(--primary); margin-right: 10px;"></i> Отбеливание Zoom 4 (1 ряд)</td><td class="price">10 000 ₽</td></tr>
+                <tr><td><i class="fas fa-home" style="color: var(--primary); margin-right: 10px;"></i> Домашнее отбеливание (каппы + гель)</td><td class="price">8 000 ₽</td></tr>
+            </tbody>
+        </table>
+
+        <!-- Ортопедия -->
+        <div class="section-title" style="margin-top: 50px;" data-aos="fade-up">
+            <h2>Ортопедия (протезирование)</h2>
+        </div>
+        <table class="price-table mb-30" data-aos="fade-up">
+            <thead>
+                <tr>
+                    <th>Услуга</th>
+                    <th>Цена</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><i class="fas fa-crown" style="color: var(--primary); margin-right: 10px;"></i> Металлокерамическая коронка</td><td class="price">от 6 000 ₽</td></tr>
+                <tr><td><i class="fas fa-gem" style="color: var(--primary); margin-right: 10px;"></i> Коронка из диоксида циркония (безметалловая)</td><td class="price">от 18 000 ₽</td></tr>
+                <tr><td><i class="fas fa-gem" style="color: var(--primary); margin-right: 10px;"></i> Керамическая коронка E-max</td><td class="price">от 25 000 ₽</td></tr>
+                <tr><td><i class="fas fa-paint-brush" style="color: var(--primary); margin-right: 10px;"></i> Винир керамический (E-max)</td><td class="price">от 25 000 ₽</td></tr>
+                <tr><td><i class="fas fa-paint-brush" style="color: var(--primary); margin-right: 10px;"></i> Винир композитный</td><td class="price">от 12 000 ₽</td></tr>
+                <tr><td><i class="fas fa-teeth-open" style="color: var(--primary); margin-right: 10px;"></i> Съёмный акриловый протез</td><td class="price">от 12 000 ₽</td></tr>
+                <tr><td><i class="fas fa-teeth" style="color: var(--primary); margin-right: 10px;"></i> Бюгельный протез</td><td class="price">от 25 000 ₽</td></tr>
+                <tr><td><i class="fas fa-teeth" style="color: var(--primary); margin-right: 10px;"></i> Нейлоновый протез</td><td class="price">от 35 000 ₽</td></tr>
+            </tbody>
+        </table>
+
+        <!-- Имплантация -->
+        <div class="section-title" style="margin-top: 50px;" data-aos="fade-up">
+            <h2>Имплантация</h2>
+        </div>
+        <table class="price-table mb-30" data-aos="fade-up">
+            <thead>
+                <tr>
+                    <th>Услуга</th>
+                    <th>Цена</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><i class="fas fa-bone" style="color: var(--primary); margin-right: 10px;"></i> Имплантация "под ключ" (имплант + абатмент + коронка)</td><td class="price">от 35 000 ₽</td></tr>
+                <tr><td><i class="fas fa-screw" style="color: var(--primary); margin-right: 10px;"></i> Установка имплантата (только имплант)</td><td class="price">от 20 000 ₽</td></tr>
+                <tr><td><i class="fas fa-circle" style="color: var(--primary); margin-right: 10px;"></i> Формирователь десны</td><td class="price">3 000 ₽</td></tr>
+                <tr><td><i class="fas fa-bolt" style="color: var(--primary); margin-right: 10px;"></i> Абатмент</td><td class="price">от 5 000 ₽</td></tr>
+                <tr><td><i class="fas fa-tooth" style="color: var(--primary); margin-right: 10px;"></i> Коронка на имплант</td><td class="price">от 10 000 ₽</td></tr>
+                <tr><td><i class="fas fa-arrows-alt-v" style="color: var(--primary); margin-right: 10px;"></i> Синус-лифтинг (закрытый)</td><td class="price">15 000 ₽</td></tr>
+                <tr><td><i class="fas fa-arrows-alt-v" style="color: var(--primary); margin-right: 10px;"></i> Синус-лифтинг (открытый)</td><td class="price">35 000 ₽</td></tr>
+            </tbody>
+        </table>
+
+        <div class="text-center mt-30" data-aos="fade-up">
+            <p style="color: var(--text-light); margin-bottom: 20px;">
+                <i class="fas fa-info-circle"></i> Цены указаны ориентировочно. Точная стоимость определяется после консультации.
+            </p>
+            <a href="kontakty.html" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Записаться на консультацию</a>
+        </div>
+    </div>
+</section>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                    <h4><i class="fas fa-tooth"></i> Альфа-Дент</h4>
+                    <p>Стоматологическая клиника в Барнауле. Комплексное лечение и профилактика.</p>
+                    <p style="margin-top: 15px;"><i class="fas fa-map-marker-alt"></i> пр-т Калинина, 28</p>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                    <h4>Услуги</h4>
+                    <a href="uslugi.html"><i class="fas fa-chevron-right"></i> Терапевтическая стоматология</a>
+                    <a href="uslugi.html"><i class="fas fa-chevron-right"></i> Хирургия и имплантация</a>
+                    <a href="uslugi.html"><i class="fas fa-chevron-right"></i> Ортопедия</a>
+                    <a href="uslugi.html"><i class="fas fa-chevron-right"></i> Детская стоматология</a>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                    <h4>Информация</h4>
+                    <a href="licenzii.html"><i class="fas fa-chevron-right"></i> Лицензии</a>
+                    <a href="poleznaya.html"><i class="fas fa-chevron-right"></i> Полезные статьи</a>
+                    <a href="akcii.html"><i class="fas fa-chevron-right"></i> Акции</a>
+                    <a href="kontakty.html"><i class="fas fa-chevron-right"></i> Контакты</a>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+73852995791">+7 (3852) 99-57-91</a></p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+73852995792">+7 (3852) 99-57-92</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:info@alpha-dent22.ru">info@alpha-dent22.ru</a></p>
+                    <p><i class="fas fa-clock"></i> Пн-Пт: 9:00–20:00<br>Сб: 9:00–15:00<br>Вс: выходной</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 ООО «Альфа-Дент». Все права защищены.</p>
+                <p style="margin-top: 10px; font-size: 12px;">Лицензия № ЛО-22-01-005123 от 15.05.2020</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка "Наверх" -->
+    <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Скрипты -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        document.getElementById('burger').addEventListener('click', function() {
+            this.classList.toggle('active');
+            document.getElementById('nav').classList.toggle('active');
+        });
+
+        const scrollTopBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+    </script>
+</body>
+</html>

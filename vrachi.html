@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наши врачи — Альфа-Дент</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div>
+                    <i class="fas fa-map-marker-alt"></i> г. Барнаул, пр-т Калинина, 28 (вход с торца)
+                </div>
+                <div>
+                    <i class="fas fa-phone"></i> <a href="tel:+73852995791">+7 (3852) 99-57-91</a> | 
+                    <a href="tel:+73852995792">+7 (3852) 99-57-92</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <a href="index.html" class="logo" style="text-decoration: none;">
+                    <div class="logo-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Альфа-Дент</h1>
+                        <span>Стоматологическая клиника</span>
+                    </div>
+                </a>
+                <nav class="nav" id="nav">
+                    <a href="index.html" ><i class="fas fa-home"></i> Главная</a>
+                    <a href="uslugi.html" ><i class="fas fa-stethoscope"></i> Услуги</a>
+                    <a href="ceny.html" ><i class="fas fa-ruble-sign"></i> Цены</a>
+                    <a href="vrachi.html" class="active"><i class="fas fa-user-md"></i> Врачи</a>
+                    <a href="otzyvy.html" ><i class="fas fa-comments"></i> Отзывы</a>
+                    <a href="akcii.html" ><i class="fas fa-percent"></i> Акции</a>
+                    <a href="poleznaya.html" ><i class="fas fa-book-medical"></i> Статьи</a>
+                    <a href="licenzii.html" ><i class="fas fa-certificate"></i> Лицензии</a>
+                    <a href="kontakty.html" ><i class="fas fa-address-book"></i> Контакты</a>
+                </nav>
+                <div class="burger" id="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ЗАГОЛОВОК СТРАНИЦЫ -->
+    <section class="hero" style="padding: 60px 0;">
+        <div class="container">
+            <h2 style="font-size: 36px;" data-aos="fade-down">Наши врачи</h2>
+            <p style="margin-top: 15px;" data-aos="fade-up" data-aos-delay="100">Команда профессионалов с многолетним опытом работы</p>
+        </div>
+    </section>
+
+    <!-- КОНТЕНТ -->
+    <section class="section">
+    <div class="container">
+        <div class="doctors-grid">
+            <div class="doctor-card" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://placehold.co/400x400/20b2aa/ffffff?text=Иванова+Е.М." alt="Иванова Елена Михайловна" class="doctor-photo">
+                <div class="doctor-info">
+                    <h3>Иванова Елена Михайловна</h3>
+                    <div class="doctor-role"><i class="fas fa-user-md"></i> Главный врач, терапевт</div>
+                    <div class="doctor-exp"><i class="fas fa-star"></i> Стаж 15 лет</div>
+                    <p style="margin-top: 15px; color: var(--text-light); font-size: 14px;">
+                        Специалист в области терапевтической стоматологии. Выполняет сложные эндодонтические лечения, реставрации передних и жевательных зубов.
+                    </p>
+                </div>
+            </div>
+            <div class="doctor-card" data-aos="fade-up" data-aos-delay="200">
+                <img src="https://placehold.co/400x400/008080/ffffff?text=Петров+А.С." alt="Петров Андрей Сергеевич" class="doctor-photo">
+                <div class="doctor-info">
+                    <h3>Петров Андрей Сергеевич</h3>
+                    <div class="doctor-role"><i class="fas fa-user-md"></i> Хирург, имплантолог</div>
+                    <div class="doctor-exp"><i class="fas fa-star"></i> Стаж 12 лет</div>
+                    <p style="margin-top: 15px; color: var(--text-light); font-size: 14px;">
+                        Специалист по имплантации и хирургическим операциям. Проводит установку имплантатов любой сложности, синус-лифтинг, костную пластику.
+                    </p>
+                </div>
+            </div>
+            <div class="doctor-card" data-aos="fade-up" data-aos-delay="300">
+                <img src="https://placehold.co/400x400/20b2aa/ffffff?text=Сидорова+М.В." alt="Сидорова Марина Владимировна" class="doctor-photo">
+                <div class="doctor-info">
+                    <h3>Сидорова Марина Владимировна</h3>
+                    <div class="doctor-role"><i class="fas fa-user-md"></i> Ортопед</div>
+                    <div class="doctor-exp"><i class="fas fa-star"></i> Стаж 10 лет</div>
+                    <p style="margin-top: 15px; color: var(--text-light); font-size: 14px;">
+                        Специалист по протезированию и эстетической стоматологии. Изготавливает коронки, виниры, съёмные и несъёмные протезы.
+                    </p>
+                </div>
+            </div>
+            <div class="doctor-card" data-aos="fade-up" data-aos-delay="400">
+                <img src="https://placehold.co/400x400/008080/ffffff?text=Кузнецова+О.Д." alt="Кузнецова Ольга Дмитриевна" class="doctor-photo">
+                <div class="doctor-info">
+                    <h3>Кузнецова Ольга Дмитриевна</h3>
+                    <div class="doctor-role"><i class="fas fa-baby"></i> Детский стоматолог</div>
+                    <div class="doctor-exp"><i class="fas fa-star"></i> Стаж 8 лет</div>
+                    <p style="margin-top: 15px; color: var(--text-light); font-size: 14px;">
+                        Специалист по детской стоматологии. Находит подход к самым маленьким пациентам, проводит лечение без страха и боли.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-30" data-aos="fade-up">
+            <a href="kontakty.html" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Записаться к врачу</a>
+        </div>
+    </div>
+</section>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                    <h4><i class="fas fa-tooth"></i> Альфа-Дент</h4>
+                    <p>Стоматологическая клиника в Барнауле. Комплексное лечение и профилактика.</p>
+                    <p style="margin-top: 15px;"><i class="fas fa-map-marker-alt"></i> пр-т Калинина, 28</p>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                    <h4>Услуги</h4>
+                    <a href="uslugi.html"><i class="fas fa-chevron-right"></i> Терапевтическая стоматология</a>
+                    <a href="uslugi.html"><i class="fas fa-chevron-right"></i> Хирургия и имплантация</a>
+                    <a href="uslugi.html"><i class="fas fa-chevron-right"></i> Ортопедия</a>
+                    <a href="uslugi.html"><i class="fas fa-chevron-right"></i> Детская стоматология</a>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                    <h4>Информация</h4>
+                    <a href="licenzii.html"><i class="fas fa-chevron-right"></i> Лицензии</a>
+                    <a href="poleznaya.html"><i class="fas fa-chevron-right"></i> Полезные статьи</a>
+                    <a href="akcii.html"><i class="fas fa-chevron-right"></i> Акции</a>
+                    <a href="kontakty.html"><i class="fas fa-chevron-right"></i> Контакты</a>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+73852995791">+7 (3852) 99-57-91</a></p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+73852995792">+7 (3852) 99-57-92</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:info@alpha-dent22.ru">info@alpha-dent22.ru</a></p>
+                    <p><i class="fas fa-clock"></i> Пн-Пт: 9:00–20:00<br>Сб: 9:00–15:00<br>Вс: выходной</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 ООО «Альфа-Дент». Все права защищены.</p>
+                <p style="margin-top: 10px; font-size: 12px;">Лицензия № ЛО-22-01-005123 от 15.05.2020</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка "Наверх" -->
+    <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Скрипты -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        document.getElementById('burger').addEventListener('click', function() {
+            this.classList.toggle('active');
+            document.getElementById('nav').classList.toggle('active');
+        });
+
+        const scrollTopBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+    </script>
+</body>
+</html>
